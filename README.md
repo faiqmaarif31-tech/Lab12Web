@@ -1,13 +1,5 @@
 # PRAKTIKUM 12 – INTEGRASI API DAN WEB DINAMIS
 
-## Identitas
-- **Nama:** Faiq Rayyan Ma'arif
-- **NIM:** ................................
-- **Kelas:** TI25 A1
-- **Program Studi:** S1 Teknik Informatika
-- **Universitas:** Universitas Pelita Bangsa
-- **Mata Kuliah:** Pemrograman Web
-
 ## 1. Deskripsi Project
 
 Project Praktikum 12 merupakan pengembangan dari project Praktikum 10 dan Praktikum 11. Pada praktikum ini dilakukan integrasi REST API menggunakan PHP dan JavaScript untuk membuat aplikasi web yang dinamis.
@@ -135,14 +127,14 @@ Pengguna harus login untuk mengakses fitur yang memerlukan autentikasi.
 
 Pengujian dilakukan untuk memastikan API dapat berjalan sesuai fungsinya.
 
-1.Mengakses endpoint GET hasil:screenshot/Screenshot 2026-12-16 081300.png
-2.Menampilkan data artikel menggunakan Fetch hasil:screenshot/Screenshot 2026-12-16 081117.png
-3.Menambahkan artikel melalui API hasil:screenshot/Screenshot 2026-12-16 081537.png
-4.Memeriksa data artikel di database hasil:screenshot/Screenshot 2026-12-16 081901.png
-5.Menguji validasi input kosong hasil:screenshot/Screenshot 2026-12-16 081930.png
-6.Menguji HTTP Method yang tidak didukung hasil:screenshot/Screenshot 2026-12-16 082628.png
-7.Memeriksa proses request melalui Network hasil:screenshot/Screenshot 2026-12-16 084401.png
-8.Menguji tampilan data HTML sebagai teks hasil:screenshot/Screenshot 2026-12-16 084526.png
+1.Mengakses endpoint GET hasil:![alt text](<screenshot/Screenshot 2026-12-16 081300.png>)
+2.Menampilkan data artikel menggunakan Fetch hasil![alt text](<screenshot/Screenshot 2026-12-16 081117.png>)
+3.Menambahkan artikel melalui API hasil:![alt text](<screenshot/Screenshot 2026-12-16 081537.png>)
+4.Memeriksa data artikel di database hasil:![alt text](<screenshot/Screenshot 2026-12-16 081901.png>)
+5.Menguji validasi input kosong hasil:![alt text](<screenshot/Screenshot 2026-12-16 081930.png>)
+6.Menguji HTTP Method yang tidak didukung hasil:![alt text](<screenshot/Screenshot 2026-12-16 082628.png>)
+7.Memeriksa proses request melalui Network hasil:![alt text](<screenshot/Screenshot 2026-12-16 084401.png>)
+8.Menguji tampilan data HTML sebagai teks hasil:![alt text](<screenshot/Screenshot 2026-12-16 084526.png>)
 
 
 ## 10. Database
