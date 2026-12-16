@@ -135,16 +135,15 @@ Pengguna harus login untuk mengakses fitur yang memerlukan autentikasi.
 
 Pengujian dilakukan untuk memastikan API dapat berjalan sesuai fungsinya.
 
-| No. | Pengujian | Hasil |
-|---|---|---|
-| 1 | Mengakses endpoint GET | Berhasil |screenshot/Screenshot 2026-12-16 081300.png
-| 2 | Menampilkan data artikel menggunakan Fetch | Berhasil |screenshot/Screenshot 2026-12-16 081117.png
-| 3 | Menambahkan artikel melalui API | Berhasil |screenshot/Screenshot 2026-12-16 081537.png
-| 4 | Memeriksa data artikel di database | Berhasil |screenshot/Screenshot 2026-12-16 081901.png
-| 5 | Menguji validasi input kosong | Berhasil |screenshot/Screenshot 2026-12-16 081930.png
-| 6 | Menguji HTTP Method yang tidak didukung | Berhasil, menghasilkan status 405 |screenshot/Screenshot 2026-12-16 082628.png
-| 7 | Memeriksa proses request melalui Network | Berhasil |screenshot/Screenshot 2026-12-16 084401.png
-| 8 | Menguji tampilan data HTML sebagai teks | Berhasil |screenshot/Screenshot 2026-12-16 084526.png
+1.Mengakses endpoint GET hasil:screenshot/Screenshot 2026-12-16 081300.png
+2.Menampilkan data artikel menggunakan Fetch hasil:screenshot/Screenshot 2026-12-16 081117.png
+3.Menambahkan artikel melalui API hasil:screenshot/Screenshot 2026-12-16 081537.png
+4.Memeriksa data artikel di database hasil:screenshot/Screenshot 2026-12-16 081901.png
+5.Menguji validasi input kosong hasil:screenshot/Screenshot 2026-12-16 081930.png
+6.Menguji HTTP Method yang tidak didukung hasil:screenshot/Screenshot 2026-12-16 082628.png
+7.Memeriksa proses request melalui Network hasil:screenshot/Screenshot 2026-12-16 084401.png
+8.Menguji tampilan data HTML sebagai teks hasil:screenshot/Screenshot 2026-12-16 084526.png
+
 
 ## 10. Database
 
